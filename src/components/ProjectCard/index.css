@@ -1,0 +1,19 @@
+.list-card {
+  width: 200px;
+  border-radius: 12px;
+  background-color: #f1f5f9;
+  box-shadow: 4px 4px 10px #475569;
+  overflow: hidden;
+}
+
+.card-img {
+  width: 100%;
+}
+
+.info-div {
+  padding-left: 12px;
+}
+
+.name {
+  font-family: Roboto;
+}
